@@ -1,17 +1,17 @@
-# Guía de participación
+# Contributing Guide
 
-¡Gracias por tu interés en este proyecto! Este repositorio está desarrollado y mantenido en solitario, por lo que seguimos unas pautas sencillas para mantener el proyecto manejable.
+Thank you for your interest in this project! This repository is developed and maintained solo, so we follow a few simple guidelines to keep the project manageable.
 
-## Cómo puedes ayudar
+## How You Can Help
 
-- **Reportar fallos (Bugs):** Si encuentras un error, abre un *Issue* indicando tu entorno, versión del proyecto, pasos para reproducirlo y los registros (*logs*) relevantes.
-- **Proponer mejoras:** Puedes abrir un *Issue* describiendo el caso de uso y por qué sería útil.
-- **Consultas y soporte:** Para preguntas de configuración o uso, utiliza la sección **Discussions** en lugar de abrir un *Issue*.
+- **Report Bugs:** If you find a bug, please open an *Issue* including your environment, project version, steps to reproduce it, and any relevant logs.
+- **Suggest Improvements:** You can open an *Issue* describing the use case and why it would be useful.
+- **Questions and Support:** For setup or usage questions, please use the **Discussions** section instead of opening an *Issue*.
 
-## Política sobre Pull Requests
+## Pull Request Policy
 
-Actualmente **no se aceptan Pull Requests externos** con nuevas funcionalidades o cambios estructurales, ya que no dispongo de tiempo para revisar y mantener código de terceros a largo plazo.
+External **Pull Requests are currently not accepted** for new features or structural changes, as I do not have the bandwidth to review and maintain third-party code in the long term.
 
-Si deseas adaptar el proyecto a tus propias necesidades, eres libre de hacer un **fork** conforme a los términos de la licencia del repositorio.
+If you wish to adapt the project to your own needs, feel free to **fork** it under the terms of the repository's license.
 
-> **Nota:** Si detectas una errata menor en la documentación, puedes mencionarlo en un *Issue* para corregirlo en la siguiente revisión.
+> **Note:** If you spot a minor typo in the documentation, feel free to mention it in an *Issue* so it can be fixed in the next revision.

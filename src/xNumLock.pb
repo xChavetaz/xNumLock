@@ -86,11 +86,11 @@ Procedure StartUpStatus()
 EndProcedure
 
 Procedure SiteLinkEvent(EventType)
-  RunProgram ( "https://sites.google.com/view/xsalomone" )
+  RunProgram ( "https://github.com/xChavetaz/xNumLock" )
 EndProcedure
 
 Procedure PayLinkEvent(EventType)
-  RunProgram ( "https://PayPal.Me/Rodrigo32" )
+  RunProgram ( "https://github.com/xChavetaz/xNumLock#support-the-project" )
 EndProcedure
 
 Language::Load(?English)
@@ -242,7 +242,7 @@ DataSection
   ; ===================================================
   Data.s "Error",            "Error"
   Data.s "ErrPref",          "Unable to open settings file "
-  Data.s "TextFree",         "This application can be used and distributed ONLY for non-commercial purposes";"Esta aplicaci�n s�lo se podr� usar y distribuir para fines NO comerciales."
+  Data.s "TextFree",         "This application can be used and distributed ONLY for non-commercial purposes";
   
   ; ===================================================
   Data.s "_GROUP_",            "Popup"
@@ -285,7 +285,7 @@ DataSection
   ; ===================================================  
 EndDataSection
 ; IDE Options = PureBasic 5.60 (Windows - x86)
-; CursorPosition = 2
+; CursorPosition = 245
 ; Folding = --
 ; EnableXP
 ; EnableCompileCount = 0

@@ -9,7 +9,7 @@
 
 Global WinAbout
 
-Global Image_0, Text_0, Text_1, Text_2, Hyperlink_0, Editor_1, Hyperlink_2, Hyperlink_3
+Global Image_0, Text_0, Text_1, Hyperlink_0, Editor_1, Hyperlink_2, Hyperlink_3
 
 Global Img_WinAbout_0
 
@@ -32,8 +32,7 @@ Procedure OpenWinAbout(x = 0, y = 0, width = 304, height = 232)
   Text_0 = TextGadget(#PB_Any, 120, 2, 176, 22, Version)
   SetGadgetFont(Text_0, FontID(#Font_WinAbout_0))
   Text_1 = TextGadget(#PB_Any, 136, 24, 144, 18, "by Xavier Salomone")
-  Text_2 = TextGadget(#PB_Any, 136, 40, 144, 18, "simplelogin-newsletter.vocation388@simplelogin.com")
-  Hyperlink_0 = HyperLinkGadget(#PB_Any, 61, 81, 203, 18, "https://github.com/xChavetaz/xNumLock", 0, #PB_HyperLink_Underline)
+  Hyperlink_0 = HyperLinkGadget(#PB_Any, 61, 81, 203, 18, "GitHub Repository", 0, #PB_HyperLink_Underline)
   SetGadgetColor(Hyperlink_0, #PB_Gadget_FrontColor,RGB(0,0,255))
   Editor_1 = EditorGadget(#PB_Any, 0, 152, 304, 80, #PB_Editor_ReadOnly | #PB_Editor_WordWrap)
   Hyperlink_2 = HyperLinkGadget(#PB_Any, 8, 112, 296, 20, "xNumLock is developed on my spare time.", 0, #PB_HyperLink_Underline)

@@ -1,20 +1,20 @@
-# Política de Seguridad
+# Security Policy
 
-## Versiones soportadas
+## Supported Versions
 
-Las correcciones de seguridad se aplican únicamente sobre la última versión publicada en la rama principal:
+Security fixes are applied only to the latest release on the main branch:
 
-| Versión | Soportada |
+| Version | Supported |
 | :--- | :--- |
-| Última release / `main` | Sí |
-| Versiones anteriores | No |
+| Latest release / `main` | Yes |
+| Older versions | No |
 
-## Cómo reportar una vulnerabilidad
+## Reporting a Vulnerability
 
-**Por favor, no publiques vulnerabilidades de seguridad en Issues públicos ni en Discussions.**
+**Please do not disclose security vulnerabilities in public Issues or Discussions.**
 
-Si detectas un fallo de seguridad:
+If you find a security issue:
 
-- Utiliza la opción **"Report a vulnerability"** en la pestaña [Security](../../security/advisories) de este repositorio.
+- Use the **"Report a vulnerability"** option under the [Security](../../security/advisories) tab of this repository.
 
-Intentaré revisar el reporte y responder lo antes posible dentro de mi disponibilidad.
+I will aim to review the report and respond as soon as my availability allows.
